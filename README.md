@@ -58,6 +58,7 @@ Awesome ChatGPT
 - [Adrenaline: Debugger that fixes errors and explains them with GPT-3](https://github.com/shobrook/adrenaline/)
 - [ChatARKit: Using ChatGPT to Create AR Experiences with Natural Language](https://github.com/trzy/ChatARKit)
 - [GPT3 Blog Post Generator](https://github.com/simplysabir/AI-Writing-Assistant)
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Multilingual Zero-PHI clinical reference platform with 60 browser-private health calculators, 52 health quizzes, 134,700+ Vietnam medical & BHYT facilities, 5 SKILL.md playbooks, and a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`).
 
 ### CLI tools
 - [Voice-based chatGPT](https://github.com/platelminto/chatgpt-conversation)
